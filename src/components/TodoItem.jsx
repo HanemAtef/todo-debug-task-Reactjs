@@ -1,4 +1,4 @@
-const TodoItem = ({ task }) => {
+const TodoItem = ({ task, onDelete }) => {
   return (
     <div className="list-group-item d-flex justify-content-between align-items-center border-0 mb-2 rounded-3 shadow-sm py-3">
       <div className="d-flex align-items-center">
@@ -15,11 +15,10 @@ const TodoItem = ({ task }) => {
           {task.text}
         </span>
       </div>
-      <button className="btn btn-sm btn-outline-danger border-0">
-        <i className="fa-solid fa-trash"></i>
+      <button className="btn btn-sm btn-outline-danger border-0" onClick={()=>onDelete(task.id)}>
+        <i className="fa-solid fa-trash" > </i>
       </button>
     </div>
   );
 };
 export default TodoItem;
-```</BrowserRouter>
