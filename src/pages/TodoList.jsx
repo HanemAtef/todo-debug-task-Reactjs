@@ -38,7 +38,7 @@ const TodoList = () => {
         </div>
 
         <div className="col-md-5">
-                    {/* here we can use outlet insted of the component AddToDo but i can't handle it gives me errors */}
+                    {/* here we can use outlet insted of the component AddToDo but i can't handle it to make the add btn add task gives me errors  */}
           <AddTodo handleAdd={handleAdd} />
         </div>
       </div>

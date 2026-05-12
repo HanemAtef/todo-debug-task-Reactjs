@@ -4,14 +4,14 @@ import styles from "./Sidebar.module.css";
 const Sidebar = () => {
   return (
     <aside className={`${styles.side}  bar`}>
-      <div className="p-4 fw-bold  fs-4 border-bottom border-secondary mb-3">
+      <div className="p-4 fw-bold  fs-4 border-bottom text-white border-secondary mb-3">
         <i className="fa-solid fa-check-double me-2"></i>Todo Master
       </div>
       <nav className="nav flex-column px-2">
-        <NavLink to="/" className="nav-link  py-3">
+        <NavLink to="/" className="nav-link text-white  py-3">
           <i className="fa-solid fa-house me-2"></i> Home
         </NavLink>
-        <NavLink to="/todos" className="nav-link  py-3">
+        <NavLink to="/todos" className="nav-link text-white  py-3">
           <i className="fa-solid fa-list-check me-2"></i> My Tasks
         </NavLink>
       </nav>
